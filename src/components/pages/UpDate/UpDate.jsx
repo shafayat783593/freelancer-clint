@@ -33,7 +33,7 @@ function UpDate() {
                 timer: 1500
               });
             navigate("/mypostedtask");
-            console.log(data)
+          
         })
     }
 

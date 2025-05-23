@@ -1,69 +1,73 @@
 import React from 'react'
-import HireExperts from "../../../assets/Hire Experts for Any Task.jpg"
-import BidSmart from "../../../assets/Bid Smart, Work Smart.webp"
+import slider1 from "../../../assets/slider 1.jpeg"
+import slider2 from "../../../assets/slider 2.jpeg"
+import { Link, useNavigate } from 'react-router'
 function Home() {
+  const navigaet = useNavigate()
 
   return (
     <>
 
 <div className="px-4">
-        {/* Slider Section */}
+       
      
         <div className="carousel w-full h-[400px] rounded-lg shadow-lg mb-12">
-      {/* Slide 1 */}
-      <div id="slide1" className="carousel-item relative w-full">
-        <img
-          src={HireExperts}
-          className="w-full object-cover"
-          alt="Freelancer working"
-        />
-        <div className="absolute flex flex-col justify-center items-center h-full left-0 top-0 bg-black bg-opacity-40 w-full p-8 text-white">
-          <h2 className="text-4xl font-bold">Hire Experts for Any Task</h2>
-          <p className="text-lg mt-2">Connect with skilled freelancers and get things done faster and better.</p>
-          <a href="/browse-tasks" className="btn btn-primary mt-4">Browse Tasks</a>
-        </div>
-        <div className="absolute flex justify-between transform -translate-y-1/2 left-4 right-4 top-1/2">
-          <a href="#slide3" className="btn btn-circle">❮</a>
-          <a href="#slide2" className="btn btn-circle">❯</a>
-        </div>
-      </div>
+          
+          <div id="slide1" className="carousel-item relative w-full">
+            <img
+              src={slider1}
+              className="w-full object-cover"
+              alt="Freelancer working"
+            />
+            <div className="absolute flex flex-col justify-center items-center h-full left-0 top-0  bg-opacity-40 w-full p-8 text-white">
+              <h2 className="text-4xl font-bold">Hire Experts for Any Task</h2>
+              <p className="text-lg mt-2">Connect with skilled freelancers and get things done faster and better.</p>
+              <Link to="/browseetask" className="btn btn-primary mt-4">Browse Tasks</Link>
+            
+            </div>
+            <div className="absolute flex justify-between transform -translate-y-1/2 left-4 right-4 top-1/2">
+              <a href="#slide3" className="btn btn-circle">❮</a>
+              <a href="#slide2" className="btn btn-circle">❯</a>
+            </div>
+          </div>
 
-      {/* Slide 2 */}
-      <div id="slide2" className="carousel-item relative w-full">
-        <img
-          src={BidSmart}
-          className="w-full object-cover"
-          alt="Remote team collaboration"
-        />
-        <div className="absolute flex flex-col justify-center items-center h-full left-0 top-0 bg-black bg-opacity-40 w-full p-8 text-white">
-          <h2 className="text-4xl font-bold">Turn Ideas into Reality</h2>
-          <p className="text-lg mt-2">Post your task, set a deadline, and watch it come to life.</p>
-          <a href="/add-task" className="btn btn-secondary mt-4">Post a Task</a>
-        </div>
-        <div className="absolute flex justify-between transform -translate-y-1/2 left-4 right-4 top-1/2">
-          <a href="#slide1" className="btn btn-circle">❮</a>
-          <a href="#slide3" className="btn btn-circle">❯</a>
-        </div>
-      </div>
+       
+          <div id="slide2" className="carousel-item relative w-full">
+            <img
+              src={slider2}
+              className="w-full object-cover"
+              alt="Remote team collaboration"
+            />
+            <div className="absolute flex flex-col justify-center items-center h-full left-0 top-0  bg-opacity-40 w-full p-8 text-white">
+              <h2 className="text-4xl font-bold">Turn Ideas into Reality</h2>
+              <p className="text-lg mt-2">Post your task, set a deadline, and watch it come to life.</p>
+              <Link to="/addtask" className="btn btn-secondary mt-4">Post a Task</Link>
+            </div>
+            <div className="absolute flex justify-between transform -translate-y-1/2 left-4 right-4 top-1/2">
+              <a href="#slide1" className="btn btn-circle">❮</a>
+              <a href="#slide3" className="btn btn-circle">❯</a>
+            </div>
+          </div>
 
-      {/* Slide 3 */}
-      <div id="slide3" className="carousel-item relative w-full">
-        <img
-          src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
-          className="w-full object-cover"
-          alt="Freelancer bidding"
-        />
-        <div className="absolute flex flex-col justify-center items-center h-full left-0 top-0 bg-black bg-opacity-40 w-full p-8 text-white">
-          <h2 className="text-4xl font-bold">Bid Smart, Work Smart</h2>
-          <p className="text-lg mt-2">Freelancers can find relevant tasks and earn based on skills.</p>
-          <a href="/login" className="btn btn-accent mt-4">Join as Freelancer</a>
+        
+          <div id="slide3" className="carousel-item relative w-full">
+            <img
+              src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+              className="w-full object-cover"
+              alt="Freelancer bidding"
+            />
+            <div className="absolute flex flex-col justify-center items-center h-full left-0 top-0 bg-opacity-40 w-full p-8 text-white">
+              <h2 className="text-4xl font-bold">Bid Smart, Work Smart</h2>
+              <p className="text-lg mt-2">Freelancers can find relevant tasks and earn based on skills.</p>
+              <a href="/login" className="btn btn-accent mt-4">Join as Freelancer</a>
+            </div>
+            <div className="absolute flex justify-between transform -translate-y-1/2 left-4 right-4 top-1/2">
+              <a href="#slide2" className="btn btn-circle">❮</a>
+              <a href="#slide1" className="btn btn-circle">❯</a>
+            </div>
+          </div>
         </div>
-        <div className="absolute flex justify-between transform -translate-y-1/2 left-4 right-4 top-1/2">
-          <a href="#slide2" className="btn btn-circle">❮</a>
-          <a href="#slide1" className="btn btn-circle">❯</a>
-        </div>
-      </div>
-    </div>
+
         {/* Featured Tasks */}
         <section className="mt-10">
           <h2 className="text-2xl font-bold mb-4">Featured Tasks</h2>

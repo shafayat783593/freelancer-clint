@@ -26,7 +26,6 @@ const MyPostedTasks = () => {
             });
     }, [user?.email]);
 
-    // ✅ Handle delete task
     const handleDelete = (id) => {
 
 
@@ -54,9 +53,7 @@ const MyPostedTasks = () => {
 
     
 
-    // if (loading) {
-    //     return <div className="text-center mt-10">Loading your tasks...</div>;
-    // }
+ 
 
     return (
         <div className="max-w-6xl mx-auto px-4 py-10">
