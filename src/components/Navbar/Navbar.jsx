@@ -16,9 +16,6 @@ function Navbar() {
         }).catch((error) => {
             console.log(error)
         });
-
-
-
         }
 
     const link =
@@ -50,8 +47,9 @@ function Navbar() {
                           {link}
                       </ul>
                   </div>
-                  <Link to="/">
-                      <img src={logo}alt="Logo" />
+                  <Link className=' flex font-bold text-center items-center' to="/">
+                      <img className='w-[70px]' src={logo}alt="Logo" />
+                      <h1 className='text-xl'>Freelance Task</h1>
                   </Link>
               </div>
 

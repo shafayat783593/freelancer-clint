@@ -1,26 +1,35 @@
 import React, { useState } from "react";
 import { FaFacebook, FaTwitter, FaLinkedin } from "react-icons/fa";
-
+import { Link } from "react-router";
+import logo from "../.././assets/logo.png"
 const Footer = () => {
     const [showModal, setShowModal] = useState(false);
 
     return (
         <footer className="bg-base-200 text-base-content mt-16 px-20 py-30 relative">
             <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+                <div className="space-y-10">
+                    <Link className=' flex font-bold text-center items-center' to="/">
+                        <img className='w-[70px]' src={logo} alt="Logo" />
+                        <h1 className='text-xl'>Freelance Task</h1>
+                    </Link>
 
-                {/* Contact Info */}
-                <div className="text-center md:text-left">
-                    <p>Email: <a className="link link-hover" href="mailto:info@example.com">sshapa17@gmail.com</a></p>
-                    <p>Phone: <a className="link link-hover" href="tel:+11234567890">01890486365</a></p>
+                    <div className="text-center md:text-left">
+                        <p>Email: <a className="link link-hover" href="mailto:info@example.com">sshapa17@gmail.com</a></p>
+                        <p>Phone: <a className="link link-hover" href="tel:+11234567890">01890486365</a></p>
+                    </div>
                 </div>
 
+             
+             
 
-                {/* Terms & Modal Trigger */}
+
+             
                 <div>
-                    <button onClick={() => setShowModal(true)} className="link link-hover text-blue-500 text-3xl">Terms & Conditions</button>
+                    <button onClick={() => setShowModal(true)} className="link link-hover text-blue-500 text-3xl underline ">Terms & Conditions</button>
                 </div>
 
-                {/* Social Icons */}
+           
                 <div className="flex gap-4">
                     <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
                         <FaFacebook className="w-6 h-6 hover:text-primary" />
@@ -34,7 +43,7 @@ const Footer = () => {
                 </div>
             </div>
 
-            {/* Modal for Terms */}
+   
             {showModal && (
                 <div className="fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center">
                     <div className="bg-white max-w-2xl p-6 rounded-lg overflow-y-auto h-[80vh] relative">
