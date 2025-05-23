@@ -6,12 +6,9 @@ import { CiMenuBurger } from "react-icons/ci";
 function Navbar() {
 
 
-    // const { user, logOut, } = use(AuthContact)
     const { user, logOut } = use(AuthContext)
     console.log(user)
-    // const { user, logOut } = useContext(AuthContext);
-    // console.log(logOut, user.displayName,)
-    // console.log(user.photoURL)
+ 
 
     const handleLogout = () => {
         logOut().then(() => {
@@ -27,12 +24,12 @@ function Navbar() {
     const link =
         <>
 
-            <NavLink className={({ isActive }) => `${isActive ? "underline text-[#9748FF] " : " text-black"} m-2 font-medium text-xl hover:text-[#9748FF]`} to="/"> Home</NavLink>
+            <NavLink className={({ isActive }) => `${isActive ? "underline text-[#72bbf6] " : " text-black"} m-2 font-medium text-xl hover:text-[#378acf]`} to="/"> Home</NavLink>
 
-            <NavLink className={({ isActive }) => `${isActive ? "underline text-[#9748FF]" : " text-black"} m-2 font-medium text-xl hover:text-[#9748FF]`} to="/addtask"> Add Task</NavLink>
+            <NavLink className={({ isActive }) => `${isActive ? "underline text-[#72bbf6]" : " text-black"} m-2 font-medium text-xl hover:text-[#378acf]`} to="/addtask"> Add Task</NavLink>
 
-            <NavLink className={({ isActive }) => `${isActive ? "underline text-[#9748FF]" : " text-black"} m-2 font-medium text-xl hover:text-[#9748FF]`} to="/browseetask"> Browse Tasks</NavLink>
-            <NavLink className={({ isActive }) => `${isActive ? "underline text-[#9748FF]" : " text-black"} m-2 font-medium text-xl hover:text-[#9748FF]`} to="/mypostedtask"> My Posted Tasks</NavLink>
+            <NavLink className={({ isActive }) => `${isActive ? "underline text-[#72bbf6]" : " text-black"} m-2 font-medium text-xl hover:text-[#378acf]`} to="/browseetask"> Browse Tasks</NavLink>
+            <NavLink className={({ isActive }) => `${isActive ? "underline text-[#72bbf6]" : " text-black"} m-2 font-medium text-xl hover:text-[#378acf]`} to="/mypostedtask"> My Posted Tasks</NavLink>
 
         </>
   return (

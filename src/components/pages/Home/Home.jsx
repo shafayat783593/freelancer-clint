@@ -59,7 +59,7 @@ function Home() {
             <div className="absolute flex flex-col justify-center items-center h-full left-0 top-0 bg-opacity-40 w-full p-8 text-white">
               <h2 className="text-4xl font-bold">Bid Smart, Work Smart</h2>
               <p className="text-lg mt-2">Freelancers can find relevant tasks and earn based on skills.</p>
-              <a href="/login" className="btn btn-accent mt-4">Join as Freelancer</a>
+              <Link to="/auth/login" className="btn btn-accent mt-4">Join as Freelancer</Link>
             </div>
             <div className="absolute flex justify-between transform -translate-y-1/2 left-4 right-4 top-1/2">
               <a href="#slide2" className="btn btn-circle">❮</a>
