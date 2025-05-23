@@ -2,7 +2,7 @@ import React, { use } from 'react'
 import { AuthContext } from '../../Provider/Context/AuthContext';
 import { Link, NavLink } from 'react-router';
 import { CiMenuBurger } from "react-icons/ci";
-
+import logo from "../.././assets/logo.png"
 function Navbar() {
 
 
@@ -51,7 +51,7 @@ function Navbar() {
                       </ul>
                   </div>
                   <Link to="/">
-                      <img src="/Companey logo.png" alt="Logo" />
+                      <img src={logo}alt="Logo" />
                   </Link>
               </div>
 
