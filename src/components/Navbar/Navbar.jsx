@@ -45,14 +45,22 @@ function Navbar() {
                         </div>
                         <ul
                             tabIndex={0}
-                            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow space-y-9">
+                            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow space-y-12   dark:bg-gray-700">
                             {link}
+                            <div className='text-2xl cursor-pointer ml-4' onClick={() => setdarkMode(!darkMode)}>
+                                {
+                                    darkMode ? <span> <GoSun /></span> : <span> <FaMoon /></span>
+                                }
+
+                            </div>
+                         
                         </ul>
                     </div>
                     <Link className=' flex font-bold text-center items-center' to="/">
                         <img className='w-[70px]' src={logo} alt="Logo" />
-                        <h1 className='text-xl'>Freelance Task</h1>
+                        <h1  className='text-xl hidden md:block'>Freelance Task</h1>
                     </Link>
+
                 </div>
 
 
@@ -97,7 +105,7 @@ function Navbar() {
                     }
 
 
-                    <div className='text-2xl cursor-pointer ml-4' onClick={() => setdarkMode(!darkMode)}>
+                    <div className='text-2xl cursor-pointer ml-4 hidden md:block' onClick={() => setdarkMode(!darkMode)}>
                         {
                             darkMode ? <span> <GoSun /></span> : <span> <FaMoon /></span>
                         }

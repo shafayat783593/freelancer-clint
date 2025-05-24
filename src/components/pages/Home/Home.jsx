@@ -5,7 +5,8 @@ import { Link, useLoaderData } from 'react-router'
 import Featured from '../../Featured/Featured'
 import { Fade } from "react-awesome-reveal";
 import { Slide } from "react-awesome-reveal";
-
+import { Briefcase, Handshake, CheckCircle } from "lucide-react";
+import FeaturedTasks from '../../Featured/Featured'
 
 
 function Home() {
@@ -76,6 +77,9 @@ function Home() {
         </div>
 
         {/* Featured Tasks */}
+
+
+        <FeaturedTasks/>
         {/* <section className="mt-10">
           <h2 className="text-2xl font-bold mb-4">Featured Tasks</h2>
           <div className="grid gap-4 md:grid-cols-3">
@@ -92,24 +96,84 @@ function Home() {
       
 
         {/* How It Works Section */}
-        <section className="mt-12">
-          <h2 className="text-2xl font-bold mb-4">How It Works</h2>
-          <div className="grid gap-4 md:grid-cols-3">
-            <div className="p-4 bg-gray-100 dark:bg-gray-800  rounded shadow">Post a task or find freelance work</div>
-            <div className="p-4 bg-gray-100 dark:bg-gray-800 rounded shadow">Bid on tasks or hire freelancers</div>
-            <div className="p-4 bg-gray-100 dark:bg-gray-800 rounded shadow">Collaborate and complete tasks</div>
+      
+
+        <section className="mt-16 px-4 md:px-8 lg:px-16">
+          <h2 className="text-3xl font-bold text-center mb-8 text-gray-800 dark:text-gray-100">
+            How It Works
+          </h2>
+          <div className="grid gap-6 md:grid-cols-3">
+            <div className="p-6 bg-white dark:bg-gray-900 rounded-2xl shadow-md text-center hover:shadow-lg transition-shadow duration-300">
+              <div className="flex justify-center mb-4 text-indigo-600 dark:text-indigo-400">
+                <Briefcase size={36} />
+              </div>
+              <h3 className="text-xl font-semibold mb-2 text-gray-800 dark:text-gray-100">Post or Find Tasks</h3>
+              <p className="text-gray-600 dark:text-gray-400">Create tasks or browse freelance jobs that match your skills and interests.</p>
+            </div>
+
+            <div className="p-6 bg-white dark:bg-gray-900 rounded-2xl shadow-md text-center hover:shadow-lg transition-shadow duration-300">
+              <div className="flex justify-center mb-4 text-indigo-600 dark:text-indigo-400">
+                <Handshake size={36} />
+              </div>
+              <h3 className="text-xl font-semibold mb-2 text-gray-800 dark:text-gray-100">Connect & Hire</h3>
+              <p className="text-gray-600 dark:text-gray-400">Bid on tasks or hire the right freelancer to bring your ideas to life.</p>
+            </div>
+
+            <div className="p-6 bg-white dark:bg-gray-900 rounded-2xl shadow-md text-center hover:shadow-lg transition-shadow duration-300">
+              <div className="flex justify-center mb-4 text-indigo-600 dark:text-indigo-400">
+                <CheckCircle size={36} />
+              </div>
+              <h3 className="text-xl font-semibold mb-2 text-gray-800 dark:text-gray-100">Collaborate & Complete</h3>
+              <p className="text-gray-600 dark:text-gray-400">Work together seamlessly, deliver results, and mark tasks as complete.</p>
+            </div>
           </div>
         </section>
 
+
         {/* Why Choose Us Section */}
-        <section className="mt-12 mb-16">
-          <h2 className="text-2xl font-bold mb-4">Why Choose Us</h2>
-          <div className="grid gap-4 md:grid-cols-3">
-            <div className="p-4 bg-green-100 rounded shadow">Vetted freelance professionals</div>
-            <div className="p-4 bg-green-100 rounded shadow">Flexible pricing for every budget</div>
-            <div className="p-4 bg-green-100 rounded shadow">Fast and reliable task completion</div>
+        <section className="mt-12 mb-16  from-green-50 to-white rounded-2xl shadow-lg p-8">
+          <h2 className="text-3xl font-extrabold text-center text-gray-800 mb-8 dark:text-gray-300">
+            Why People Love Working With Us
+          </h2>
+          <div className="grid gap-6 md:grid-cols-3 ">
+            <div className="bg-white p-6 rounded-2xl shadow-md hover:shadow-xl transition duration-300 dark:bg-gray-700 dark:text-gray-100">
+              <div className="flex items-center space-x-4 mb-4">
+                <div className="text-green-500 text-3xl">
+                  💼
+                </div>
+                <h3 className="text-lg font-semibold text-gray-800 dark:text-white">Expert Freelancers</h3>
+              </div>
+              <p className="text-gray-600 dark:text-gray-400">
+                Work with thoroughly vetted professionals ready to deliver top-tier results.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl shadow-md hover:shadow-xl transition duration-300 dark:bg-gray-700 dark:text-gray-100">
+              <div className="flex items-center space-x-4 mb-4">
+                <div className="text-green-500 text-3xl">
+                  💸
+                </div>
+                <h3 className="text-lg font-semibold text-gray-800 dark:text-white ">Transparent Pricing</h3>
+              </div>
+              <p className="text-gray-600  dark:text-gray-400">
+                Choose plans that suit your budget with no hidden costs or surprises.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-2xl shadow-md hover:shadow-xl transition duration-300 dark:bg-gray-700 dark:text-gray-100">
+              <div className="flex items-center space-x-4 mb-4">
+                <div className="text-green-500 text-3xl">
+                  ⚡
+                </div>
+                <h3 className="text-lg font-semibold text-gray-800  dark:text-white">Swift Delivery</h3>
+              </div>
+              <p className="text-gray-600  dark:text-gray-400">
+                Count on quick turnarounds and dependable results every time.
+              </p>
+            </div>
           </div>
         </section>
+
       </div>
 
       
