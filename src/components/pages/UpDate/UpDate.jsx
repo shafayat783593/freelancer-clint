@@ -5,7 +5,7 @@ import Swal from 'sweetalert2';
 
 function UpDate() {
     const {_id, title, budget, deadline, description, category } = useLoaderData()
-    console.log(title)
+  
 
 
 

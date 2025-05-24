@@ -16,7 +16,7 @@ function Navbar() {
         logOut().then(() => {
 
         }).catch((error) => {
-            console.log(error)
+            
         });
     }
 

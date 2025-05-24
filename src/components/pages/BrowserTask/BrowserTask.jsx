@@ -3,7 +3,7 @@ import { Link, useLoaderData } from "react-router";
 
 const BrowseTask = () => {
     const Alltask = useLoaderData()
-    console.log(Alltask)
+
 
 
 

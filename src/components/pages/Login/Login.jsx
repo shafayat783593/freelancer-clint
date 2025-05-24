@@ -20,7 +20,7 @@ function Login() {
         const form = e.target
         const formData = FormData(form)
         const userformData = Object.fromEntries(formData)
-        console.log(userformData)
+       
         const email = e.target.email.value
         const password = e.target.password.value
 
@@ -51,7 +51,7 @@ function Login() {
         gitLogin().then(res => {
             Nagavite(`${location.state ? location.state : "/"}`)
         }).catch(error => {
-            console.log(error)
+    
         })
     }
 
