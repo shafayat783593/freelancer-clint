@@ -1,12 +1,26 @@
-# React + Vite
+Freelance Task Marketplace
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live Site: https://freelance-task-8606e.web.app/
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Post and Manage Tasks: Users can add tasks with details like title, description, budget, and deadlines.
 
-## Expanding the ESLint configuration
+ Freelancer Bidding: Freelancers can place bids on tasks and track how many bids they have placed.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ Featured Tasks Section: Displays a dynamic list of 6 tasks with the most recent deadlines using MongoDB's limit operator.
+
+ Authentication: Firebase authentication for user login and register and google github.
+
+Ui: Smooth animations, modals, and alerts using libraries like Framer Motion, SweetAlert2, and React Toastify.
+
+Tech Stack
+
+Frontend: React, TailwindCSS, DaisyUI
+
+Backend: Node.js with Express .
+
+Authentication: Firebase
+
+aditional pakage:  Helmet, React Icons
+
