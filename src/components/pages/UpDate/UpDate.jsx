@@ -40,7 +40,7 @@ function UpDate() {
 
     return (
         <div className="max-w-3xl mx-auto bg-base-200 dark:bg-gray-700 text-black p-8 rounded-lg shadow-md my-10">
-            <h2 className="text-3xl font-bold mb-6 text-center">Update Task now</h2>
+            <h2 className="text-3xl font-bold mb-6 dark:text-gray-300  text-center">Update Task now</h2>
             <form onSubmit={handleSubmit} className="space-y-4">
 
                 {/* Task Title */}
