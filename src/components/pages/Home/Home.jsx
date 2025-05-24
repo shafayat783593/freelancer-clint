@@ -3,6 +3,11 @@ import slider1 from "../../../assets/slider 1.jpeg"
 import slider2 from "../../../assets/slider 2.jpeg"
 import { Link, useLoaderData } from 'react-router'
 import Featured from '../../Featured/Featured'
+import { Fade } from "react-awesome-reveal";
+import { Slide } from "react-awesome-reveal";
+
+
+
 function Home() {
   const lod = useLoaderData()
   console.log(lod)
@@ -22,9 +27,9 @@ function Home() {
               alt="Freelancer working"
             />
             <div className="absolute flex flex-col justify-center items-center h-full left-0 top-0  bg-opacity-40 w-full p-8 text-white">
-              <h2 className="text-4xl font-bold">Hire Experts for Any Task</h2>
+              <Slide direction="down" cascade > <h2 className="text-4xl font-bold">Hire Experts for Any Task</h2></Slide>
               <p className="text-lg mt-2">Connect with skilled freelancers and get things done faster and better.</p>
-              <Link to="/browseetask" className="btn btn-primary mt-4">Browse Tasks</Link>
+              <Slide direction="up" cascade >  <Link to="/browseetask" className="btn btn-primary mt-4">Browse Tasks</Link></Slide>
             
             </div>
             <div className="absolute flex justify-between transform -translate-y-1/2 left-4 right-4 top-1/2">
@@ -41,9 +46,9 @@ function Home() {
               alt="Remote team collaboration"
             />
             <div className="absolute flex flex-col justify-center items-center h-full left-0 top-0  bg-opacity-40 w-full p-8 text-white">
-              <h2 className="text-4xl font-bold">Turn Ideas into Reality</h2>
+              <Slide direction="down" cascade > <h2 className="text-4xl font-bold">Turn Ideas into Reality</h2></Slide>
               <p className="text-lg mt-2">Post your task, set a deadline, and watch it come to life.</p>
-              <Link to="/addtask" className="btn btn-secondary mt-4">Post a Task</Link>
+              <Slide direction="up" cascade ><Link to="/addtask" className="btn btn-secondary mt-4">Post a Task </Link></Slide>
             </div>
             <div className="absolute flex justify-between transform -translate-y-1/2 left-4 right-4 top-1/2">
               <a href="#slide1" className="btn btn-circle">❮</a>
@@ -59,9 +64,9 @@ function Home() {
               alt="Freelancer bidding"
             />
             <div className="absolute flex flex-col justify-center items-center h-full left-0 top-0 bg-opacity-40 w-full p-8 text-white">
-              <h2 className="text-4xl font-bold">Bid Smart, Work Smart</h2>
+              <Slide direction="down" cascade > <h2 className="text-4xl font-bold">Bid Smart, Work Smart</h2></Slide>
               <p className="text-lg mt-2">Freelancers can find relevant tasks and earn based on skills.</p>
-              <Link to="/auth/login" className="btn btn-accent mt-4">Join as Freelancer</Link>
+              <Slide direction="up" cascade > <Link to="/auth/login" className="btn btn-accent mt-4">Join as Freelancer</Link></Slide>
             </div>
             <div className="absolute flex justify-between transform -translate-y-1/2 left-4 right-4 top-1/2">
               <a href="#slide2" className="btn btn-circle">❮</a>
