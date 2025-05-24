@@ -42,18 +42,18 @@ const AddTask = () => {
 
 
     return (
-        <div className="max-w-3xl mx-auto bg-base-200 p-8 rounded-lg shadow-md my-10">
+        <div className="max-w-3xl mx-auto bg-base-200 dark:bg-gray-700 text-black p-8 rounded-lg shadow-md my-10">
             <h2 className="text-3xl font-bold mb-6 text-center">Add New Task</h2>
             <form onSubmit={handleSubmit} className="space-y-4">
 
                 {/* Task Title */}
                 <div>
-                    <label className="label">Task Title</label>
+                    <label className="label dark:text-gray-200 ">Task Title</label>
                     <input
                         type="text"
                         name="title"
                         required
-                        className="input input-bordered w-full"
+                        className="input input-bordered w-full dark:bg-gray-900 dark:text-white"
                         placeholder="Enter task title"
 
                     />
@@ -61,11 +61,11 @@ const AddTask = () => {
 
                 {/* Category Dropdown */}
                 <div>
-                    <label className="label">Category</label>
+                    <label className="label dark:text-gray-200">Category</label>
                     <select
                         name="category"
                         required
-                        className="select select-bordered w-full"
+                        className="input input-bordered w-full dark:bg-gray-900 dark:text-white"
 
                     >
                         <option value="">Select Category</option>
@@ -79,11 +79,11 @@ const AddTask = () => {
 
                 {/* Description */}
                 <div>
-                    <label className="label">Description</label>
+                    <label className="label dark:text-gray-200">Description</label>
                     <textarea
                         name="description"
                         required
-                        className="textarea textarea-bordered w-full"
+                        className="input input-bordered w-full dark:bg-gray-900 dark:text-white"
                         rows="4"
                         placeholder="Describe what needs to be done"
 
@@ -92,24 +92,24 @@ const AddTask = () => {
 
                 {/* Deadline */}
                 <div>
-                    <label className="label">Deadline</label>
+                    <label className="label dark:text-gray-200">Deadline</label>
                     <input
                         type="date"
                         name="deadline"
                         required
-                        className="input input-bordered w-full"
+                        className="input input-bordered w-full dark:bg-gray-900 dark:text-white"
 
                     />
                 </div>
 
                 {/* Budget */}
                 <div>
-                    <label className="label">Budget ($)</label>
+                    <label className="label dark:text-gray-200">Budget ($)</label>
                     <input
                         type="number"
                         name="budget"
                         required
-                        className="input input-bordered w-full"
+                        className="input input-bordered w-full dark:bg-gray-900 dark:text-white"
                         placeholder="e.g. 150"
 
                     />
@@ -118,10 +118,10 @@ const AddTask = () => {
                 {/* Read-only User Email */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div>
-                        <label className="label">Your Name</label>
+                        <label className="label dark:text-gray-200">Your Name</label>
                         <input
                             type="text"
-                            className="input input-bordered w-full"
+                            className="input input-bordered w-full dark:bg-gray-900 dark:text-white"
                             value={user?.displayName}
                             readOnly
                             name="name"
@@ -130,14 +130,14 @@ const AddTask = () => {
                     </div>
 
                     <div>
-                        <label className="label">Your Email</label>
+                        <label className="label dark:text-gray-200">Your Email</label>
                         <input
 
                             type="email"
                             value={user?.email}
                             name="email"
                             readOnly
-                            className="input input-bordered w-full"
+                            className="input input-bordered w-full dark:bg-gray-900 dark:text-white"
 
 
                         />

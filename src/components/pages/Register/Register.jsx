@@ -96,19 +96,19 @@ function Register() {
                     whileInView={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 1 }}
 
-                    className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl py-5">
+                    className="card bg-base-100 dark:bg-gray-800 w-full max-w-sm shrink-0 shadow-2xl py-5">
                     <h1 className='text-center my-3.5 font-bold text-3xl text-[#9748FF]'>Register </h1>
                     <div className="card-body">
                         <form onSubmit={handelSubmit} className="fieldset">
                             <label className="label text-xl font-semibold">Your Name</label>
-                            <input required name='name' type="text" className="input" placeholder="Your Name" />
+                            <input required name='name' type="text" className="input dark:bg-gray-700 text-white" placeholder="Your Name" />
                             {nameError && <p className='text-red-500'>{nameError}</p>}
                             <label className="label text-xl font-semibold">Photo URL</label>
-                            <input required name='url' type="url" className="input" placeholder="Enter your photo" />
+                            <input required name='url' type="url" className="input dark:bg-gray-700 text-white" placeholder="Enter your photo" />
                             <label className="label text-xl font-semibold">Email</label>
-                            <input required name='email' type="email" className="input" placeholder="Email" />
+                            <input required name='email' type="email" className="input dark:bg-gray-700 text-white" placeholder="Email" />
                             <label className="label text-xl font-semibold">Password</label>
-                            <input required name='password' type="password" className="input" placeholder="Password" />
+                            <input required name='password' type="password" className="input dark:bg-gray-700 text-white" placeholder="Password" />
                             <p className='text-red-600 font-bold'>{passworderror}</p>
                             <button type='submit' className="btn btn-neutral mt-4">Register</button>
                         </form>

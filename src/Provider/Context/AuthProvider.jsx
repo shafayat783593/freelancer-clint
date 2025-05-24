@@ -1,7 +1,7 @@
-import React, {  useEffect, useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import { createUserWithEmailAndPassword, onAuthStateChanged, signOut, signInWithEmailAndPassword, updateProfile, sendPasswordResetEmail, GoogleAuthProvider, signInWithPopup, GithubAuthProvider } from "firebase/auth";
 import { auth } from '../../components/Firebase/Firebase_init';
-import { AuthContext } from './AuthContext';
+import { AuthContext, ThemContext } from './AuthContext';
 
 function AuthProvider({ children }) {
 
@@ -10,6 +10,21 @@ function AuthProvider({ children }) {
 
     const [loading, setloading] = useState(true)
     const [user, setuser] = useState(null)
+    const [darkMode, setdarkMode] = useState(
+        localStorage.getItem("theme") === "dark")
+
+    useEffect(() => {
+        if (darkMode) {
+            document.documentElement.classList.add("dark")
+            localStorage.setItem("theme", "dark")
+        } else {
+            document.documentElement.classList.remove("dark")
+            localStorage.setItem("theme", "light")
+        }
+    }, [darkMode])
+          
+
+
 
 
     const createUser = (email, password) => {
@@ -83,18 +98,25 @@ function AuthProvider({ children }) {
         updateUser,
         forgetPassword,
         googleLogin,
-        gitLogin
+        gitLogin,
+        darkMode,
+        setdarkMode
 
     }
 
 
 
 
-    return (<AuthContext value={userData}>
-        {children}
-    </AuthContext>
+    return (
+        <AuthContext.Provider value={userData}>
+            <ThemContext.Provider value={{ darkMode, setdarkMode }}>
 
+                {children}
+            </ThemContext.Provider>
+        </AuthContext.Provider>
     )
+      
+    
 }
 
 export default AuthProvider

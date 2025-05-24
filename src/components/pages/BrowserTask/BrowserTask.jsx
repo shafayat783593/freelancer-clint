@@ -7,24 +7,6 @@ const BrowseTask = () => {
 
 
 
-    // const [tasks, setTasks] = useState([]);
-    // const [loading, setLoading] = useState(true);
-
-    // useEffect(() => {
-    //     fetch("https://your-api-url.com/tasks") // Replace with your actual API
-    //         .then((res) => res.json())
-    //         .then((data) => {
-    //             setTasks(data);
-    //             setLoading(false);
-    //         })
-    //         .catch((err) => {
-    //             console.error("Error fetching tasks:", err);
-    //             setLoading(false);
-    //         });
-    // }, []);
-
-    // if (loading) return <div className="text-center mt-10">Loading...</div>;
-
     return (
         <div className="max-w-6xl mx-auto px-4 py-10">
             <h2 className="text-3xl font-bold mb-8 text-center">Browse Tasks</h2>
@@ -33,7 +15,7 @@ const BrowseTask = () => {
                 {Alltask.map((task) => (
                     <div
                         key={task._id}
-                        className="card bg-base-100 shadow-md border border-base-300"
+                        className="card bg-base-100 dark:bg-gray-700 dark:border-gray-600 shadow-md border border-base-300"
                     >
                         <div className="card-body">
                             <h3 className="text-xl font-semibold">{task.title}</h3>
@@ -48,7 +30,7 @@ const BrowseTask = () => {
 
                             <div className="card-actions justify-end mt-4">
                                 <Link to={`/task/${task._id}`}>
-                                    <button className="btn btn-outline btn-primary btn-sm">
+                                    <button className="btn btn-outline dark:text-white btn-primary btn-sm">
                                         See Details
                                     </button>
                                 </Link>

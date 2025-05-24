@@ -1,14 +1,16 @@
 import React from 'react'
 import slider1 from "../../../assets/slider 1.jpeg"
 import slider2 from "../../../assets/slider 2.jpeg"
-import { Link, useNavigate } from 'react-router'
+import { Link, useLoaderData } from 'react-router'
+import Featured from '../../Featured/Featured'
 function Home() {
-  const navigaet = useNavigate()
+  const lod = useLoaderData()
+  console.log(lod)
 
   return (
     <>
 
-<div className="px-4">
+<div className="px-4 dark:bg-gray-900 dark:text-white " > 
        
      
         <div className="carousel w-full h-[400px] rounded-lg shadow-lg mb-12">
@@ -69,7 +71,7 @@ function Home() {
         </div>
 
         {/* Featured Tasks */}
-        <section className="mt-10">
+        {/* <section className="mt-10">
           <h2 className="text-2xl font-bold mb-4">Featured Tasks</h2>
           <div className="grid gap-4 md:grid-cols-3">
             {["Logo Design", "Web Dev", "Data Entry", "Social Media", "Writing", "Video Edit"].map((title, idx) => (
@@ -80,15 +82,17 @@ function Home() {
               </div>
             ))}
           </div>
-        </section>
+        </section> */}
+{/* <Featured/> */}
+      
 
         {/* How It Works Section */}
         <section className="mt-12">
           <h2 className="text-2xl font-bold mb-4">How It Works</h2>
           <div className="grid gap-4 md:grid-cols-3">
-            <div className="p-4 bg-gray-100 rounded shadow">Post a task or find freelance work</div>
-            <div className="p-4 bg-gray-100 rounded shadow">Bid on tasks or hire freelancers</div>
-            <div className="p-4 bg-gray-100 rounded shadow">Collaborate and complete tasks</div>
+            <div className="p-4 bg-gray-100 dark:bg-gray-800  rounded shadow">Post a task or find freelance work</div>
+            <div className="p-4 bg-gray-100 dark:bg-gray-800 rounded shadow">Bid on tasks or hire freelancers</div>
+            <div className="p-4 bg-gray-100 dark:bg-gray-800 rounded shadow">Collaborate and complete tasks</div>
           </div>
         </section>
 

@@ -62,11 +62,11 @@ const MyPostedTasks = () => {
             {tasks.length === 0 ? (
                 <p className="text-center text-gray-500">You haven't posted any tasks yet.</p>
             ) : (
-                <div className="overflow-x-auto">
-                    <table className="table table-zebra w-full border border-base-300">
-                        <thead className="bg-base-200">
+                <div className="overflow-x-auto rounded-lg">
+                    <table className="table table-zebra dark:text-black w-full border-base-300">
+                        <thead className="bg-base-200 dark:bg-gray-700 dark:text-gray-400">
                             <tr>
-                                <th>Title</th>
+                                <th >Title</th>
                                 <th>Deadline</th>
                                 <th>Budget</th>
                                 <th>Actions</th>
@@ -74,11 +74,11 @@ const MyPostedTasks = () => {
                         </thead>
                         <tbody>
                             {tasks.map((task) => (
-                                <tr key={task._id}>
-                                    <td>{task.title}</td>
+                                <tr className="dark:bg-gray-600" key={task._id}>
+                                    <td >{task.title}</td>
                                     <td>{task.deadline}</td>
                                     <td>${task.budget}</td>
-                                    <td className="flex flex-wrap gap-2 mt-1">
+                                    <td className="flex flex-wrap gap-2 mt-1 ">
                                         <Link to={`/updatetask/${task._id}`}>
                                             <button className="btn btn-sm btn-outline btn-info">Update</button>
                                         </Link>

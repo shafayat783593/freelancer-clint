@@ -6,7 +6,7 @@ const Footer = () => {
     const [showModal, setShowModal] = useState(false);
 
     return (
-        <footer className="bg-base-200 text-base-content mt-16 px-20 py-30 relative">
+        <footer className="bg-base-200 text-base-content dark:bg-gray-900 dark:text-white mt-16 px-20 py-30 relative">
             <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
                 <div className="space-y-10">
                     <Link className=' flex font-bold text-center items-center' to="/">
@@ -49,7 +49,7 @@ const Footer = () => {
                     <div className="bg-white max-w-2xl p-6 rounded-lg overflow-y-auto h-[80vh] relative">
                         <button
                             onClick={() => setShowModal(false)}
-                            className="absolute top-2 right-4 text-xl font-bold"
+                            className="absolute top-2 right-4 text-xl font-bold dark:text-black cursor-pointerb"
                         >
                             ✕
                         </button>
