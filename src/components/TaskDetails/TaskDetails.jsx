@@ -1,4 +1,4 @@
-import React, {  useState } from 'react';
+import React, { useState } from 'react';
 import { useLoaderData } from 'react-router';
 
 
@@ -8,7 +8,7 @@ const TaskDetails = () => {
     const [bidsCount, setBidsCount] = useState(initialBidsCount);
 
     const handleBid = () => {
-        fetch(`http://localhost:3000/tasks/${_id}/bid`, {
+        fetch(`https://freelance-server-site.vercel.app/tasks/${_id}/bid`, {
             method: 'PATCH',
             headers: {
                 'Content-Type': 'application/json',
@@ -17,10 +17,10 @@ const TaskDetails = () => {
             .then(res => res.json())
             .then(data => {
                 if (data.modifiedCount > 0) {
-                    setBidsCount(bidsCount +1);
+                    setBidsCount(bidsCount + 1);
                 }
             })
-          
+
     };
 
     return (

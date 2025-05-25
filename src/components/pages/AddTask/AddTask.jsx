@@ -7,7 +7,7 @@
 import React, { useContext } from "react";
 import Swal from "sweetalert2";
 import { AuthContext } from "../../../Provider/Context/AuthContext";
-import {  useNavigate } from "react-router";
+import { useNavigate } from "react-router";
 
 const AddTask = () => {
     const { user } = useContext(AuthContext); // user.displayName, user.email
@@ -18,9 +18,9 @@ const AddTask = () => {
         const form = e.target
         const forData = new FormData(form)
         const userData = Object.fromEntries(forData.entries())
-        console.log({ userData })
 
-        fetch(" http://localhost:3000/addTask", {
+
+        fetch(" https://freelance-server-site.vercel.app/addTask", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify(userData),

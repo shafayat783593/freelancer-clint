@@ -9,7 +9,7 @@ function Navbar() {
     const { darkMode, setdarkMode } = use(ThemContext)
 
     const { user, logOut } = use(AuthContext)
-    console.log(user)
+   
 
 
     const handleLogout = () => {

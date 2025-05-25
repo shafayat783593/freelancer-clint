@@ -23,7 +23,7 @@ export const router = createBrowserRouter([
         children: ([
             {
                 index: true,
-             
+
                 path: "/",
                 Component: Home
             }, {
@@ -34,39 +34,39 @@ export const router = createBrowserRouter([
             },
             {
                 path: "browseetask",
-                loader: () => fetch("http://localhost:3000/addTask"),
+                loader: () => fetch("https://freelance-server-site.vercel.app/addTask"),
                 Component: BrowseTask,
-                HydrateFallback:Loading
+                HydrateFallback: Loading
             }, {
                 path: "task/:id",
-                loader: ({ params }) => fetch(`http://localhost:3000/task/${params.id}`),
+                loader: ({ params }) => fetch(`https://freelance-server-site.vercel.app/task/${params.id}`),
                 element: <PrivateProvider>
                     <Task />
                 </PrivateProvider>,
                 HydrateFallback: Loading
-                
+
             }, {
                 path: "mypostedtask",
-            
+
                 element: <PrivateProvider >
                     <MyPostedTasks />
                 </PrivateProvider >
 
             },
             {
-                path:"updatetask/:id",
-                loader: ({ params }) => fetch(`http://localhost:3000/updatetask/${params.id}`),
-               element:<PrivateProvider>
-                <UpDate/>
-               </PrivateProvider>,
+                path: "updatetask/:id",
+                loader: ({ params }) => fetch(`https://freelance-server-site.vercel.app/updatetask/${params.id}`),
+                element: <PrivateProvider>
+                    <UpDate />
+                </PrivateProvider>,
                 HydrateFallback: Loading
-            },{
+            }, {
                 path: "forgetpasswore",
-                Component:ForgetPassword
-            },{
-                path:"task/:id/bids",
-                loader: ({params }) => fetch(`http://localhost:3000/task/${params.id}`),
-                Component:TaskDetails
+                Component: ForgetPassword
+            }, {
+                path: "task/:id/bids",
+                loader: ({ params }) => fetch(`https://freelance-server-site.vercel.app/task/${params.id}`),
+                Component: TaskDetails
             }
         ])
 

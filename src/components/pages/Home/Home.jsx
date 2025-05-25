@@ -1,7 +1,7 @@
 import React from 'react'
 import slider1 from "../../../assets/slider 1.jpeg"
 import slider2 from "../../../assets/slider 2.jpeg"
-import { Link, useLoaderData } from 'react-router'
+import { Link } from 'react-router'
 import Featured from '../../Featured/Featured'
 import { Fade } from "react-awesome-reveal";
 import { Slide } from "react-awesome-reveal";
@@ -10,8 +10,8 @@ import FeaturedTasks from '../../Featured/Featured'
 
 
 function Home() {
-  const lod = useLoaderData()
-  console.log(lod)
+  
+  
 
   return (
     <>
@@ -76,27 +76,12 @@ function Home() {
           </div>
         </div>
 
-        {/* Featured Tasks */}
 
 
         <FeaturedTasks/>
-        {/* <section className="mt-10">
-          <h2 className="text-2xl font-bold mb-4">Featured Tasks</h2>
-          <div className="grid gap-4 md:grid-cols-3">
-            {["Logo Design", "Web Dev", "Data Entry", "Social Media", "Writing", "Video Edit"].map((title, idx) => (
-              <div key={idx} className="card bg-base-100 shadow-md p-4">
-                <h3 className="font-semibold text-lg">{title}</h3>
-                <p>$100</p>
-                <p>Deadline: May {25 + idx}, 2025</p>
-              </div>
-            ))}
-          </div>
-        </section> */}
-{/* <Featured/> */}
-      
+ 
 
-        {/* How It Works Section */}
-      
+    
 
         <section className="mt-16 px-4 md:px-8 lg:px-16">
           <h2 className="text-3xl font-bold text-center mb-8 text-gray-800 dark:text-gray-100">
@@ -130,7 +115,7 @@ function Home() {
         </section>
 
 
-        {/* Why Choose Us Section */}
+     
         <section className="mt-12 mb-16  from-green-50 to-white rounded-2xl shadow-lg p-8">
           <h2 className="text-3xl font-extrabold text-center text-gray-800 mb-8 dark:text-gray-300">
             Why People Love Working With Us

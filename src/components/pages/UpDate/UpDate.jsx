@@ -4,8 +4,8 @@ import { AuthContext } from '../../../Provider/Context/AuthContext';
 import Swal from 'sweetalert2';
 
 function UpDate() {
-    const {_id, title, budget, deadline, description, category } = useLoaderData()
-  
+    const { _id, title, budget, deadline, description, category } = useLoaderData()
+
 
 
 
@@ -20,7 +20,7 @@ function UpDate() {
         const userData = Object.fromEntries(forData.entries())
 
 
-        fetch(`http://localhost:3000/addTask/${_id}`, {
+        fetch(`https://freelance-server-site.vercel.app/addTask/${_id}`, {
             method: "PUT",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify(userData),
@@ -31,9 +31,9 @@ function UpDate() {
                 title: "Task Update successfully",
                 showConfirmButton: false,
                 timer: 1500
-              });
+            });
             navigate("/mypostedtask");
-          
+
         })
     }
 
@@ -47,6 +47,7 @@ function UpDate() {
                 <div>
                     <label className="label dark:text-gray-200 ">Task Title</label>
                     <input
+                        defaultValue={title}
                         type="text"
                         name="title"
                         required
@@ -60,6 +61,7 @@ function UpDate() {
                 <div>
                     <label className="label dark:text-gray-200">Category</label>
                     <select
+                        defaultValue={category}
                         name="category"
                         required
                         className="input input-bordered w-full dark:bg-gray-900 dark:text-white"
@@ -78,6 +80,7 @@ function UpDate() {
                 <div>
                     <label className="label dark:text-gray-200">Description</label>
                     <textarea
+                        defaultValue={description}
                         name="description"
                         required
                         className="input input-bordered w-full dark:bg-gray-900 dark:text-white"
@@ -91,6 +94,7 @@ function UpDate() {
                 <div>
                     <label className="label dark:text-gray-200">Deadline</label>
                     <input
+                        defaultValue={deadline}
                         type="date"
                         name="deadline"
                         required
@@ -103,6 +107,7 @@ function UpDate() {
                 <div>
                     <label className="label dark:text-gray-200">Budget ($)</label>
                     <input
+                        defaultValue={budget}
                         type="number"
                         name="budget"
                         required

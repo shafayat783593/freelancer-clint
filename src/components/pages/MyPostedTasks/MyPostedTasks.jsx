@@ -12,9 +12,9 @@ const MyPostedTasks = () => {
 
     // ✅ Load user's posted tasks
     useEffect(() => {
-      
 
-        fetch(`http://localhost:3000/myTasks/${user.email}`)
+
+        fetch(`https://freelance-server-site.vercel.app/myTasks/${user.email}`)
             .then((res) => res.json())
             .then((data) => {
                 setTasks(data);
@@ -37,7 +37,7 @@ const MyPostedTasks = () => {
             confirmButtonText: "Yes, delete it!",
         }).then((result) => {
             if (result.isConfirmed) {
-                fetch(`http://localhost:3000/tasks/${id}`, {
+                fetch(`https://freelance-server-site.vercel.app/tasks/${id}`, {
                     method: "DELETE",
                 })
                     .then((res) => res.json())
@@ -51,9 +51,9 @@ const MyPostedTasks = () => {
         });
     };
 
-    
 
- 
+
+
 
     return (
         <div className="max-w-6xl mx-auto px-4 py-10">
