@@ -101,14 +101,14 @@ function Register() {
                     <div className="card-body">
                         <form onSubmit={handelSubmit} className="fieldset">
                             <label className="label text-xl font-semibold">Your Name</label>
-                            <input required name='name' type="text" className="input dark:bg-gray-700 text-white" placeholder="Your Name" />
+                            <input required name='name' type="text" className="input dark:bg-gray-700 dark:text-white" placeholder="Your Name" />
                             {nameError && <p className='text-red-500'>{nameError}</p>}
                             <label className="label text-xl font-semibold">Photo URL</label>
-                            <input required name='url' type="url" className="input dark:bg-gray-700 text-white" placeholder="Enter your photo" />
+                            <input required name='url' type="url" className="input dark:bg-gray-700 dark:text-white" placeholder="Enter your photo" />
                             <label className="label text-xl font-semibold">Email</label>
-                            <input required name='email' type="email" className="input dark:bg-gray-700 text-white" placeholder="Email" />
+                            <input required name='email' type="email" className="input dark:bg-gray-700 dark:text-white" placeholder="Email" />
                             <label className="label text-xl font-semibold">Password</label>
-                            <input required name='password' type="password" className="input dark:bg-gray-700 text-white" placeholder="Password" />
+                            <input required name='password' type="password" className="input dark:bg-gray-700 dark:text-white" placeholder="Password" />
                             <p className='text-red-600 font-bold'>{passworderror}</p>
                             <button type='submit' className="btn btn-neutral mt-4">Register</button>
                         </form>

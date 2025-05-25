@@ -76,9 +76,9 @@ function Login() {
                     <div className="card-body">
                         <form onSubmit={hanelSubmit} className="fieldset">
                             <label className="label text-xl font-semibold">Email</label>
-                            <input required type="email" name='email' ref={emailRef} className="input dark:bg-gray-700 text-white" placeholder="Email" />
-                            <label className="label text-xl font-semibold">Password</label>
-                            <input required type="password" name='password' className="input dark:bg-gray-700 text-white " placeholder="Password" />
+                            <input required type="email" name='email' ref={emailRef} className="input dark:bg-gray-700 dark:text-white" placeholder="Email" />
+                            <label className="label text-xl font-semibold ">Password</label>
+                            <input required type="password" name='password' className="input dark:bg-gray-700 dark:text-white " placeholder="Password" />
                             <Link to="/forgetpasswore"><span className="link link-hover">Forgot password?</span></Link>
                             {error && <p className='text-red-500'> {error}</p>}
                             <button type='submit' className="btn btn-neutral mt-4">Login</button>
