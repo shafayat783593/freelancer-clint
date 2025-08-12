@@ -22,7 +22,7 @@ function AuthProvider({ children }) {
             localStorage.setItem("theme", "light")
         }
     }, [darkMode])
-          
+
 
 
 
@@ -115,8 +115,8 @@ function AuthProvider({ children }) {
             </ThemContext.Provider>
         </AuthContext.Provider>
     )
-      
-    
+
+
 }
 
 export default AuthProvider
